@@ -3,23 +3,6 @@
 
 I study statistical learning, time-dependent data, and the reliability of machine learning systems.
 
-## Research map
-
-```mermaid
-flowchart TD
-    R["Quantitative & ML Research"] --> S["Statistical ML"]
-    R --> T["Temporal Modelling"]
-    R --> L["Reliable AI"]
-    S --> C["Covariance Estimation"]
-    S --> O["Regularization"]
-    T --> H["Forecast Horizons"]
-    T --> M["Market Simulation"]
-    L --> D["Data Quality"]
-    L --> E["Model Evaluation"]
-    C --- H
-    M --- E
-```
-
 ## Current research
 
 - **Covariance shrinkage and forecast horizon** — investigating how temporal dependence changes the optimal regularization of covariance estimates across prediction horizons.
