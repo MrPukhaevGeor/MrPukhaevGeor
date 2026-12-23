@@ -37,7 +37,3 @@ Python, C++, SQL, CUDA C++, Triton, R and Julia; PyTorch, scientific computing, 
 A longer [research portfolio](https://github.com/MrPukhaevGeor/PukhaevG) is also available.
 
 The older repositories are retained as a record of earlier work. Research results and their limitations are documented in the corresponding projects, rather than combined into a single profile-wide score.
-
-<p align="center">
-  <img src="griffith.webp" width="300" alt="Griffith looking toward a castle" />
-</p>
