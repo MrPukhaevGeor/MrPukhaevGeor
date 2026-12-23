@@ -1,97 +1,33 @@
- #  Привет, меня зовут Геор
+# Georgy Pukhaev
 
-##  Обо мне
-- Машинное обучение и исследование алгоритмов — моя основная сфера.  
-- Работаю с **данными, математическими моделями и оптимизацией рабочих процессов**.  
-- веду проекты от **EDA и построения моделей** до **деплоя в продакшн и MLOps**.  
-- Активно развиваюсь в классическом ML\DL\CV  
+Research-oriented ML engineer. I work on language-model evaluation, statistical machine learning, and experimental methods for reliable ML systems. I am particularly interested in problems where a convincing metric can hide a failure in the underlying method.
 
----
+## Current research
 
-##  Стек и инструменты
+- **Covariance shrinkage and forecast horizon** — investigating how temporal dependence changes the optimal regularization of covariance estimates across prediction horizons.
+- **[Data quality in LLM-generated ML pipelines](https://github.com/MrPukhaevGeor/llm-agents-data-quality)** — a controlled study of execution feedback and model-based code review. The repository includes the paper, experimental protocol, recorded runs and analysis scripts.
+- **[Visual monitoring of UAVs](https://github.com/MrPukhaevGeor/Drone-monitoring-system)** — past applied research in computer vision and visual tracking.
 
-### ML / DL
-- **PyTorch** — кастомные модели, исследование архитектур, доработка loss-функций  
-- **TensorFlow/Keras** — быстрые прототипы и продакшн  
-- **scikit-learn** — регрессия, классификация, кластеризация  
-- **XGBoost, LightGBM, CatBoost** — градиентный бустинг для табличных данных  
+## Experience
 
-### CV / NLP
-- **OpenCV** — обработка изображений и видео  
-- **YOLO, Detectron2, MMDetection** — detection/segmentation пайплайны  
-- **Hugging Face Transformers** — NLP, LLM, seq2seq  
-- **Diffusion Models / GANs** — генеративные подходы  
+I spent six months working through a contractor on Sber's PDLC / GigaCode project, contributing to the research tooling for evaluating code generation models.
 
-### Data & Infrastructure
-- **Pandas, NumPy, Polars** — анализ и трансформация данных  
-- **SQL (PostgreSQL, SQLite)** — проектирование и оптимизация запросов  
-- **FastAPI, Flask** — ML API-сервисы  
-- **Docker** — контейнеризация и деплой моделей  
-- **Airflow / Prefect** — управление ML-пайплайнами  
+## Competitions and education
 
-### High-Performance / Low-Level
-- **CUDA / TorchScript** — ускорение вычислений  
-- **Linux / Bash** — настройка окружений, скриптинг  
+- AIDAO 2025 — top 30 out of approximately 900 teams.
+- Winner, Days of Science research competition.
+- Winner, international team and individual mathematical modelling tournament for school students.
+- ICPC quarterfinal participant.
+- NUST MISIS — Business Informatics (undergraduate).
+- Deep Learning School (MIPT), Advanced Deep Learning (MISIS / ITAM), Yandex Lyceum, Samsung Innovation Campus.
 
----
+## Technical interests
 
-## Прочий бэграунд
-- Архитектуры **CNN, RNN, Transformers, Diffusion models**  
-- **MLOps**: автоматизация обучения и деплоя моделей  
-- **Оптимизация обучения**: mixed precision, распределённые вычисления  
-- **Explainable AI (XAI)** и интерпретация моделей  
-- Реализация **state-of-the-art алгоритмов** из научных статей  
+Python, C++, SQL, CUDA C++, Triton, R and Julia; PyTorch, scientific computing, time-series modelling, model evaluation and reproducible experimentation.
 
----
+## Selected applied work
 
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=MrPukhaevGeor&repo=Drone-monitoring-system&theme=tokyonight&description=1)](https://github.com/MrPukhaevGeor/Drone-monitoring-system)  
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=MrPukhaevGeor&repo=Energy-Balance-Forecasting-and-Planning-App&theme=tokyonight&description=1)](https://github.com/MrPukhaevGeor/Energy-Balance-Forecasting-and-Planning-App)  
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=MrPukhaevGeor&repo=Social-Media-Data-EDA&theme=tokyonight&description=1)](https://github.com/MrPukhaevGeor/Social-Media-Data-EDA)
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=MrPukhaevGeor&repo=Central-Asia-Data-Analysis&theme=tokyonight&description=1)](https://github.com/MrPukhaevGeor/Central-Asia-Data-Analysis)
----
-## 📊 ML Метрики проектов
+- [Energy balance forecasting](https://github.com/MrPukhaevGeor/Energy-Balance-Forecasting-and-Planning-App) — an earlier study of statistical and neural forecasting methods.
+- [OCR post-processing](https://github.com/MrPukhaevGeor/ru-passport-ocr-gate) — experiments with conservative document acceptance and error analysis.
 
-**Точность моделей:**
-- Детекция дронов: **98.2% mAP** 
-- Прогноз энергобаланса: **RMSE: 0.023** 
-- Анализ соцсетей: **F1-score: 0.94**
-  
-**Общая статистика на данный момент:**
-- **Обработано данных:** 15TB+ 
-- **Обучено моделей:** 50+ 
-- **Production деплой:** 12 моделей
----
-## Топовые языки
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MrPukhaevGeor&layout=compact&theme=radical)  
-
----
-
-## ML-инструменты
-
-| **Frameworks** | **Data Tools** | **Deployment** | **Core** |
-|:---------------|:---------------|:---------------|:---------|
-| ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) | ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) |
-| ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white) | ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) | ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white) |
-| ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white) | ![Polars](https://img.shields.io/badge/Polars-0099CC?logo=polars&logoColor=white) | ![Airflow](https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white) | ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) |
-| ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white) | ![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white) | ![Prefect](https://img.shields.io/badge/Prefect-212121?logo=prefect&logoColor=white) | ![CUDA](https://img.shields.io/badge/CUDA-76B900?logo=nvidia&logoColor=white) |
-| ![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?logo=xgboost&logoColor=white) |  | ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white) |  |
-| ![LightGBM](https://img.shields.io/badge/LightGBM-0B9E48?logo=lightgbm&logoColor=white) |  |  |  |
-| ![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?logo=catboost&logoColor=black) |  |  |  |
-| ![OpenCV](https://img.shields.io/badge/OpenCV-27338e?logo=opencv&logoColor=white) |  |  |  |
-| ![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?logo=huggingface&logoColor=black) |  |  |  |
----
-
-## Рандомная шутка
-![Jokes](https://readme-jokes.vercel.app/api?theme=tokyonight)  
-
----
-
-## Контакты
-<p align="center">
-  <a href="https://t.me/@Geor_Pukh">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
-  </a>
-  <a href="https://vk.com/id781140391">
-    <img src="https://img.shields.io/badge/VK-0077FF?style=for-the-badge&logo=vk&logoColor=white"/>
-  </a>
-</p>
+The older repositories are retained as a record of earlier work. Research results and their limitations are documented in the corresponding projects, rather than combined into a single profile-wide score.
