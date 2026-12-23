@@ -2,6 +2,18 @@
 
 Research-oriented ML engineer. I work on language-model evaluation, statistical machine learning, and experimental methods for reliable ML systems. I am particularly interested in problems where a convincing metric can hide a failure in the underlying method.
 
+## Research highlight
+
+<table>
+<tr>
+<td align="center"><h3>304</h3>recorded experimental runs</td>
+<td align="center"><h3>37/37</h3>scored cases relied on synthetic leakage<br>without a data-aware critic</td>
+<td align="center"><h3>0/12</h3>scored cases relied on synthetic leakage<br>with a data-aware critic</td>
+</tr>
+</table>
+
+The leakage comparison comes from the second experimental batch, using one model and a deliberately conspicuous synthetic leakage feature. [Read the study and reproduce the analysis.](https://github.com/MrPukhaevGeor/llm-agents-data-quality)
+
 ## Current research
 
 - **Covariance shrinkage and forecast horizon** — investigating how temporal dependence changes the optimal regularization of covariance estimates across prediction horizons.
